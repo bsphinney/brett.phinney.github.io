@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brett Phinney | The Mass Spec Whisperer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --ucd-blue: #022851;
+            --ucd-gold: #DAAA00;
+            --bg-light: #f4f7f6;
+            --text-dark: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--ucd-blue);
+            color: white;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo { font-weight: bold; font-size: 1.2rem; }
+        nav ul { list-style: none; display: flex; gap: 20px; padding: 0; margin: 0; }
+        nav a { color: white; text-decoration: none; font-weight: 500; transition: color 0.3s;}
+        nav a:hover { color: var(--ucd-gold); }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(rgba(2, 40, 81, 0.9), rgba(2, 40, 81, 0.8)), url('https://placehold.co/1200x600/022851/FFF?text=timsTOF+Goes+Brrr');
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        header h1 { font-size: 3.5rem; margin-bottom: 10px; }
+        header p { font-size: 1.5rem; color: var(--ucd-gold); }
+        .social-links { margin-top: 20px; }
+        .social-links a { color: white; font-size: 1.5rem; margin: 0 10px; text-decoration: none; }
+        .social-links a:hover { color: var(--ucd-gold); }
+
+        /* Sections */
+        section { padding: 60px 20px; max-width: 900px; margin: 0 auto; }
+        
+        h2 { color: var(--ucd-blue); border-bottom: 3px solid var(--ucd-gold); display: inline-block; padding-bottom: 5px; }
+
+        /* About Grid */
+        .about-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; align-items: start; }
+        .profile-pic { width: 100%; border-radius: 50%; border: 5px solid var(--ucd-gold); }
+
+        /* Publication Cards */
+        .pub-card {
+            background: white;
+            border-left: 5px solid var(--ucd-gold);
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+        .pub-card:hover { transform: translateY(-5px); }
+        .pub-title { font-weight: bold; font-size: 1.1rem; color: var(--ucd-blue); }
+        .pub-meta { font-size: 0.9rem; color: #666; margin-bottom: 10px; }
+        .pub-comment { font-style: italic; color: #555; background: #fffbe6; padding: 10px; border-radius: 5px; margin-top: 10px; }
+
+        /* Footer */
+        footer {
+            background: var(--ucd-blue);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: var(--ucd-gold);
+            color: var(--ucd-blue);
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .about-grid { grid-template-columns: 1fr; }
+            header h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Brett Phinney</div>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#pubs">Publications</a></li>
+            <li><a href="#youtube">YouTube</a></li>
+            <li><a href="#blog">Blog</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Ionizing Proteins Since the 90s</h1>
+        <p>Director, UC Davis Proteomics Core | Mass Spec Whisperer</p>
+        <div class="social-links">
+            <a href="https://scholar.google.com/citations?user=2p9wV0kAAAAJ&hl=en" target="_blank" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+            <a href="https://orcid.org/" target="_blank" title="ORCID"><i class="fab fa-orcid"></i></a>
+            <a href="https://github.com/" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://twitter.com/UCDavisProteomics" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="about-grid">
+            <div>
+                <img src="https://placehold.co/400x400/022851/FFF?text=Brett+Phinney" alt="Brett Phinney" class="profile-pic">
+            </div>
+            <div>
+                <h2>Who Am I?</h2>
+                <p>Hi, I'm Brett. I run the <strong>UC Davis Proteomics Core</strong>.</p>
+                <p>My job basically involves taking complex biological samples, blasting them with lasers and electricity until they fall apart, and then using math to figure out what they used to be. It's essentially very expensive puzzle-solving.</p>
+                <p>I specialize in <strong>DIA (Data Independent Acquisition)</strong>, because missing values are for quitters, and high-throughput workflows because I like to go home on time.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pubs" style="background-color: var(--bg-light);">
+        <h2>Selected Publications (The Hits)</h2>
+        <p>I have over 100 publications. Some are ground-breaking, some are just me running a gel for a friend. Here are the interesting ones:</p>
+        
+        <div class="pub-card">
+            <div class="pub-title">Divergent and self-reactive immune responses in the CNS of COVID-19 patients</div>
+            <div class="pub-meta">Song et al. | Cell Reports Medicine (2021)</div>
+            <div class="pub-comment">
+                <i class="fas fa-quote-left"></i> 
+                The "Serious Science" paper. We looked at the CSF proteome of COVID patients. A lot of work, a lot of authors, and actually very cool immunology.
+            </div>
+        </div>
+
+        <div class="pub-card">
+            <div class="pub-title">Sex estimation using sexually dimorphic amelogenin protein fragments in human enamel</div>
+            <div class="pub-meta">Parker et al. | Journal of Archaeological Science (2019)</div>
+            <div class="pub-comment">
+                <i class="fas fa-quote-left"></i> 
+                The "CSI: Davis" paper. We figured out how to tell biological sex from tooth enamel proteins. Very useful for archaeology and cold cases.
+            </div>
+        </div>
+
+        <div class="pub-card">
+            <div class="pub-title">Analysis of the pumpkin phloem proteome...</div>
+            <div class="pub-meta">Lin et al. | Molecular & Cellular Proteomics (2009)</div>
+            <div class="pub-comment">
+                <i class="fas fa-quote-left"></i> 
+                The "Pumpkin" paper. Yes, pumpkins have a proteome. No, it didn't taste like pie. One of my most cited papers because plant proteomics is wild.
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="https://scholar.google.com/citations?user=2p9wV0kAAAAJ&hl=en" class="btn" target="_blank">See all 100+ on Google Scholar</a>
+        </div>
+    </section>
+
+    <section id="youtube">
+        <h2>Classes & Tutorials</h2>
+        <p>When I'm not in the lab, I'm yelling at software on YouTube. Check out the <strong>UC Davis Proteomics</strong> channel for tutorials on DIA-NN, FragPipe, and why your normalization strategy is wrong.</p>
+        
+        <div class="pub-card" style="border-left-color: #ff0000;">
+            <h3><i class="fab fa-youtube" style="color: red;"></i> Recent Highlight</h3>
+            <p><strong>Doing Differential Expression analysis on Proteomics Data using Limpa!!</strong></p>
+            <p>Because who doesn't want to make their stats easier?</p>
+        </div>
+    </section>
+
+    <section id="blog">
+        <h2>The Blog</h2>
+        <p><em>Rants, raves, and instrument error codes.</em></p>
+        
+        <div class="pub-card" style="border-left: none; border-top: 4px solid var(--ucd-blue);">
+            <h3><a href="#" style="color: var(--ucd-blue); text-decoration: none;">Why Keratin is the Bane of my Existence</a></h3>
+            <p style="font-size: 0.8rem; color: #888;">January 9, 2026</p>
+            <p>If I see one more skin protein in a liver sample, I am going to scream. Here is a guide on how to wear gloves properly...</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Brett Phinney. Opinions are my own, not the University's (usually).</p>
+        <p><small>Built with HTML, CSS, and too much caffeine.</small></p>
+    </footer>
+
+</body>
+</html>
